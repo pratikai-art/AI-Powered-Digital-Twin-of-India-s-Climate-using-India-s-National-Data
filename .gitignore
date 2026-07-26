@@ -1,0 +1,21 @@
+# Python & Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Heavy Data (Keep the folders, ignore the gigabytes)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.npy
+data/scalers/*.pkl
+
+# Massive AI Weights
+models/checkpoints/*.pth
+*.onnx
+
+# OS junk
+.DS_Store
+Thumbs.db
+data/processed/fused_climate_tensor.nc
